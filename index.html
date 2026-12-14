@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home.css?v=12">
+  <link rel="stylesheet" href="home.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to content</a>
@@ -88,18 +88,31 @@
 
     <section id="examples" class="wrap section">
       <p class="kicker reveal">Examples</p>
-      <div class="grid2">
-        <article class="card reveal"><h3>Client intake and job status</h3><p>An example application that allows office administrators to manage client jobs submitted via web form. A status page is created for every client that
-        is automatically updated when administrators change the status of the job.</p>
-          <div class="links">
-            <a href="https://expandoutward.github.io/client-intake/" target="_blank" rel="noopener noreferrer">Documentation</a>
-            <a href="https://rumble.com/v7ie9m2-empowering-david-custom-application-example.html" target="_blank" rel="noopener noreferrer">Video Demo</a>
-          </div></article>
-        <article class="card reveal"><h3>Receipt to spreadsheet</h3><p>An example automation that demonstrates how data from an image can be automatically populated into spreadsheets or Quickbooks. In this demo, information from a receipt sent via email is automatically parsed and added to a Google Sheet.</p>
-          <div class="links">
-            <a href="docs/automation/">Documentation</a>
-            <a href="https://us2.make.com/public/shared-scenario/12MeD9fH19D/receipt-automation" target="_blank" rel="noopener noreferrer">Make.com</a>
-          </div></article>
+      <div class="examples">
+        <button type="button" class="examples__arrow examples__arrow--prev" aria-label="Previous example" aria-controls="examples-scroller" disabled>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 6 8.5 12l6 6"/></svg>
+        </button>
+        <button type="button" class="examples__arrow examples__arrow--next" aria-label="Next example" aria-controls="examples-scroller">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6 15.5 12l-6 6"/></svg>
+        </button>
+        <div class="examples__scroller" id="examples-scroller" role="region" aria-roledescription="carousel" aria-label="Examples">
+          <article class="card reveal"><h3>PR Command Center</h3><p>A custom dashboard for PR firms and similar businesses that integrates with and organizes data from HubSpot.</p>
+            <div class="links">
+              <a href="https://expandoutward.github.io/pr-command-center-wiki/" target="_blank" rel="noopener noreferrer">Documentation</a>
+              <a href="https://rumble.com/v7jx5fw-empowering-david-integrated-hubspot-dashboard-demo.html" target="_blank" rel="noopener noreferrer">Video</a>
+            </div></article>
+          <article class="card reveal"><h3>Client intake and job status</h3><p>An example application that allows office administrators to manage client jobs submitted via web form. A status page is created for every client that
+          is automatically updated when administrators change the status of the job.</p>
+            <div class="links">
+              <a href="https://expandoutward.github.io/client-intake/" target="_blank" rel="noopener noreferrer">Documentation</a>
+              <a href="https://rumble.com/v7ie9m2-empowering-david-custom-application-example.html" target="_blank" rel="noopener noreferrer">Video Demo</a>
+            </div></article>
+          <article class="card reveal"><h3>Receipt to spreadsheet</h3><p>An example automation that demonstrates how data from an image can be automatically populated into spreadsheets or Quickbooks. In this demo, information from a receipt sent via email is automatically parsed and added to a Google Sheet.</p>
+            <div class="links">
+              <a href="docs/automation/">Documentation</a>
+              <a href="https://us2.make.com/public/shared-scenario/12MeD9fH19D/receipt-automation" target="_blank" rel="noopener noreferrer">Make.com</a>
+            </div></article>
+        </div>
       </div>
       <p class="note reveal">These are working demos, not client case studies.</p>
     </section>
@@ -154,6 +167,6 @@
     </div>
   </footer>
   <script src="scripts.js"></script>
-  <script src="home.js"></script>
+  <script src="home.js?v=13"></script>
 </body>
 </html>
