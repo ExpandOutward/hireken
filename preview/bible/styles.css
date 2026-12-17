@@ -28,8 +28,8 @@
   --ink: #1C1917;
   --crimson: #7A1414;
   --cream: #F6F0E1;
-  --gold: #E6D3A1;
-  --gold-deep: #C6A15E;
+  --gold: #E4C56A;
+  --gold-deep: #B98B35;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --serif: "EB Garamond", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
 }
@@ -63,7 +63,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid #F3D47E;
   outline-offset: 3px;
 }
 
@@ -112,7 +112,7 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--cream);
+  color: #DFB657;
   font-family: var(--serif);
   font-size: 22px;
   font-weight: 600;
@@ -121,10 +121,25 @@ a {
   white-space: nowrap;
 }
 
-.brand img {
-  width: 36px;
+.brand span {
+  color: #DFB657;
+  background-image: linear-gradient(128deg, #F3D47E 0%, #DFB657 34%, #C6A15E 70%, #B98B35 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0.45px 1px 0 rgba(18, 10, 2, 0.9)) drop-shadow(-0.35px -0.35px 0 rgba(243, 212, 126, 0.45));
+}
+
+.brand img,
+.foil-logo {
+  width: 40px;
   height: auto;
   display: block;
+}
+
+.brand:hover .foil-logo,
+.brand:focus-visible .foil-logo {
+  filter: brightness(1.12) drop-shadow(0 0 6px rgba(243, 212, 126, 0.4));
 }
 
 .site-nav {
@@ -185,7 +200,7 @@ a {
 }
 
 .hero__logo {
-  width: min(240px, 68vw);
+  width: min(280px, 74vw);
   margin: 0 auto 22px;
   display: block;
 }
@@ -209,12 +224,12 @@ h2 {
 }
 
 .emboss {
-  color: #E4C98A;
-  background-image: linear-gradient(180deg, #F8E8BC 0%, #E4C98A 40%, #C6A15E 68%, #F3E2B0 100%);
+  color: #DFB657;
+  background-image: linear-gradient(168deg, #F3D47E 0%, #DFB657 34%, #C6A15E 68%, #B98B35 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 1px 0 rgba(255, 246, 220, 0.28)) drop-shadow(0 2px 1px rgba(0, 0, 0, 0.7));
+  filter: drop-shadow(0 1px 0 rgba(255, 236, 186, 0.3)) drop-shadow(0 2px 1px rgba(18, 10, 2, 0.78));
 }
 
 .lead {
@@ -276,7 +291,7 @@ h2 {
 
 .kicker {
   margin: 0 0 8px;
-  color: #D4B36A;
+  color: #DFB657;
   font-family: var(--sans);
   font-size: 13px;
   font-weight: 700;
@@ -515,15 +530,22 @@ fieldset[aria-invalid="true"] {
   text-decoration: none;
 }
 
-.footer__icons a:hover {
-  background: rgba(246, 240, 225, 0.1);
+.footer__icons a:hover,
+.footer__icons a:focus-visible {
+  background: rgba(243, 212, 126, 0.1);
 }
 
-.footer__icons img,
-.footer__icons svg {
-  width: 20px;
-  height: 20px;
+.foil-icon {
+  width: 22px;
+  height: 22px;
   display: block;
+  overflow: visible;
+  filter: drop-shadow(0.55px 0.85px 0 rgba(12, 7, 2, 0.9)) drop-shadow(-0.35px -0.35px 0 rgba(243, 212, 126, 0.28));
+}
+
+.footer__icons a:hover .foil-icon,
+.footer__icons a:focus-visible .foil-icon {
+  filter: drop-shadow(0.55px 0.85px 0 rgba(12, 7, 2, 0.85)) drop-shadow(-0.4px -0.45px 0 rgba(255, 236, 186, 0.7)) brightness(1.14);
 }
 
 .footer__privacy {
@@ -545,7 +567,7 @@ fieldset[aria-invalid="true"] {
     margin-left: auto;
   }
 
-  .brand span {
+  .site-header .brand span {
     display: none;
   }
 
