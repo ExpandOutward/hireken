@@ -176,9 +176,28 @@ function initContactForm() {
   });
 }
 
+function initNav() {
+  const button = document.querySelector(".nav-toggle");
+  const header = document.querySelector(".site-header");
+  if (!button || !header) {
+    return;
+  }
+  button.addEventListener("click", () => {
+    const open = header.classList.toggle("is-open");
+    button.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  header.querySelectorAll(".site-nav a").forEach((link) => {
+    link.addEventListener("click", () => {
+      header.classList.remove("is-open");
+      button.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
 function boot() {
   applyContactEmail();
   initContactForm();
+  initNav();
 }
 
 if (document.readyState === "loading") {
