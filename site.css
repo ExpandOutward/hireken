@@ -356,10 +356,23 @@ hr {
 
 .privacy-card a,
 .testimony-card a,
-.contact-lines a {
+.contact-lines a,
+.church-intro a {
   color: var(--crimson);
   font-weight: 600;
   text-underline-offset: 3px;
+}
+
+.church-intro p { margin: 0; line-height: 1.6; }
+.church-intro p + p,
+.church-intro ul + p { margin-top: 1em; }
+.church-intro ul {
+  margin: 0.85em 0 0;
+  padding-left: 1.25em;
+}
+.church-intro li {
+  margin: 0.45em 0;
+  line-height: 1.6;
 }
 
 .quote {
