@@ -23,7 +23,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png?v=7">
     <link rel="manifest" href="../site.webmanifest">
     <link rel="stylesheet" href="/site.css?v=4">
-    <link rel="stylesheet" href="styles.css?v=1">
+    <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -71,18 +71,13 @@
             <h1 class="emboss" id="games-heading">Games</h1>
             <div class="game-grid">
                 <article class="game-card">
-                    <h2>Untitled Game</h2>
+                    <h2>Empowering Daniel</h2>
                     <div class="game-card__cover">
-                        <!-- To swap in real cover art, replace the placeholder block below with an image and leave the buttons where they are:
-                             <img class="game-card__art" src="cover.jpg" alt="Untitled Game cover art"> -->
-                        <div class="game-card__placeholder" role="img" aria-label="Cover art coming soon">
-                            <svg viewBox="0 0 180 240" aria-hidden="true" focusable="false">
-                                <rect x="18" y="22" width="144" height="196" rx="4" fill="none" stroke="#8A6424" stroke-width="2"/>
-                                <path d="M46 168c18-28 34-28 44-8 12-26 30-30 48-6" fill="none" stroke="#8A6424" stroke-width="2" stroke-linecap="round"/>
-                                <circle cx="68" cy="86" r="14" fill="none" stroke="#8A6424" stroke-width="2"/>
-                            </svg>
-                            <span>Cover art coming soon</span>
-                        </div>
+                        <!-- To swap cover art, replace church/empowering-daniel-cover.webp and update both img tags below.
+                             Keep the enlarge button around the card image, and leave Play and About outside that button. -->
+                        <button class="game-card__enlarge" type="button" data-game-dialog="game-daniel-cover" aria-label="Enlarge Empowering Daniel cover art">
+                            <img class="game-card__art" src="empowering-daniel-cover.webp" alt="Empowering Daniel cover art: a man holding a Holy Bible stands in the rain before a glowing cross, with a bearded man beside a black limousine." width="1024" height="1024">
+                        </button>
                         <div class="game-card__actions">
                             <button class="game-card__play" type="button" disabled>Play</button>
                             <button class="game-card__about" type="button" data-game-dialog="game-untitled-about">About</button>
@@ -98,6 +93,12 @@
                     <p>Daniel embarks on a special mission to help four struggling men understand the source of their struggles and surrender themselves to God. He is chauffeured by a mysterious man in a black limousine who debriefs him on each individual that he is about to encounter. Each level consisists of hidden objects that fit together like puzzle pieces and help Daniel figure out how to accomplish his mission.</p>
                     <h3>Game Play</h3>
                     <p><strong>Empowering Daniel</strong> is a 2D side scrolling adventure that blends mystery, life lessons, and scripture. Artifacts are found throughout the game that can be cashed in for special prayer requests that reveal scriptures. The scriptures can then be read to each levels protagonist which depletes their resistence meter. Taking damage and spending too much time away from the mission depletes Daniel's temptation meter. The goal of each level is to guide the level-specific protagnoist to salvation before the temptation meter fills. The final level is a mind-bending twist that pulls everything together.</strong></p>
+                </div>
+            </dialog>
+            <dialog class="game-dialog game-lightbox" id="game-daniel-cover" aria-label="Empowering Daniel cover art">
+                <div class="game-lightbox__frame">
+                    <button class="game-dialog__close" type="button">Close</button>
+                    <img src="empowering-daniel-cover.webp" alt="Empowering Daniel cover art: a man holding a Holy Bible stands in the rain before a glowing cross, with a bearded man beside a black limousine." width="1024" height="1024">
                 </div>
             </dialog>
             <h1 class="emboss">Promotional</h1>
@@ -145,6 +146,6 @@
 
     <script src="../scripts.js"></script>
     <script src="../home.js"></script>
-    <script src="games.js?v=1"></script>
+    <script src="games.js?v=2"></script>
 </body>
 </html>
