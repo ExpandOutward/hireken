@@ -22,7 +22,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.png?v=7">
     <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png?v=7">
     <link rel="manifest" href="../site.webmanifest">
-    <link rel="stylesheet" href="/site.css?v=3">
+    <link rel="stylesheet" href="/site.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=1">
 </head>
 <body>
 
@@ -67,6 +68,40 @@
                 </ul>
                 <p>Each of these items will include Empowering David branding as an attempt to promote my business. Payment and additional promotion are completely optional.</p>
             </section>
+            <h1 class="emboss" id="games-heading">Games</h1>
+            <div class="game-grid">
+                <article class="game-card">
+                    <h2>Untitled Game</h2>
+                    <div class="game-card__cover">
+                        <!-- To swap in real cover art, replace the placeholder block below with an image and leave the buttons where they are:
+                             <img class="game-card__art" src="cover.jpg" alt="Untitled Game cover art"> -->
+                        <div class="game-card__placeholder" role="img" aria-label="Cover art coming soon">
+                            <svg viewBox="0 0 180 240" aria-hidden="true" focusable="false">
+                                <rect x="18" y="22" width="144" height="196" rx="4" fill="none" stroke="#8A6424" stroke-width="2"/>
+                                <path d="M46 168c18-28 34-28 44-8 12-26 30-30 48-6" fill="none" stroke="#8A6424" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="68" cy="86" r="14" fill="none" stroke="#8A6424" stroke-width="2"/>
+                            </svg>
+                            <span>Cover art coming soon</span>
+                        </div>
+                        <div class="game-card__actions">
+                            <button class="game-card__play" type="button" disabled>Play</button>
+                            <button class="game-card__about" type="button" data-game-dialog="game-untitled-about">About</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <dialog class="game-dialog" id="game-untitled-about" aria-labelledby="game-untitled-about-title">
+                <div class="game-dialog__panel">
+                    <button class="game-dialog__close" type="button">Close</button>
+                    <h2 id="game-untitled-about-title">Untitled Game</h2>
+                    <h3>Story</h3>
+                    <p>Coming soon.</p>
+                    <!-- Ken's Story paragraphs go here. -->
+                    <h3>Game Play</h3>
+                    <p>Coming soon.</p>
+                    <!-- Ken's Game Play paragraphs go here. -->
+                </div>
+            </dialog>
             <h1 class="emboss">Promotional</h1>
             <div class="print-grid">
                 <article class="print-card">
@@ -112,5 +147,6 @@
 
     <script src="../scripts.js"></script>
     <script src="../home.js"></script>
+    <script src="games.js?v=1"></script>
 </body>
 </html>
