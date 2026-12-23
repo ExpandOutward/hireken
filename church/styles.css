@@ -15,7 +15,8 @@
 
 #church .church-intro h2,
 #church .print-card h2,
-#church .game-card h2 {
+#church .game-card h2,
+#church .insert-card h2 {
   margin-top: 0.2em;
   color: var(--crimson);
   font-size: clamp(26px, 3vw, 34px);
@@ -35,6 +36,72 @@
 
 #church .print-card h2 {
   margin-bottom: 8px;
+}
+
+.insert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 280px));
+  justify-content: center;
+  gap: 18px;
+}
+
+.insert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 18px 16px 16px;
+  border-radius: 2px;
+  background-color: var(--parchment);
+  background-image: url("../images/paper.webp");
+  background-size: 512px 512px;
+  color: var(--ink);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.46);
+}
+
+.insert-card h2 {
+  margin: 0.1em 0 12px;
+  text-align: center;
+}
+
+.insert-card__enlarge {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.insert-card__enlarge img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 240px;
+}
+
+.insert-card__pdf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: 1px solid #1c1917;
+  border-radius: 999px;
+  background: #e4c56a;
+  color: #1c1917;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.insert-card__pdf:hover {
+  background: #f0e2b4;
 }
 
 .game-grid {
@@ -244,6 +311,10 @@
 
   #church .church-intro h3 {
     margin-top: 1.05em;
+  }
+
+  .insert-grid {
+    grid-template-columns: minmax(0, 280px);
   }
 
   .game-grid {
