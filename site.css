@@ -252,7 +252,6 @@ hr {
 }
 
 .panel hr,
-.testimony-card hr,
 .privacy-card hr,
 .print-card hr {
   width: min(8rem, 34%);
@@ -310,7 +309,6 @@ hr {
 }
 
 .panel,
-.testimony-card,
 .privacy-card,
 .print-card {
   margin-top: 22px;
@@ -325,7 +323,6 @@ hr {
 
 .panel h2,
 .panel h3,
-.testimony-card h2,
 .privacy-card h2,
 .print-card h2,
 .tile--principles h3 {
@@ -340,7 +337,6 @@ hr {
 .print-card h2 { margin-top: 0; }
 
 .panel p,
-.testimony-card p,
 .privacy-card p,
 .print-card p,
 .tile p,
@@ -351,11 +347,9 @@ hr {
 }
 
 .prose p + p,
-.testimony-card p + p,
 .privacy-card p + p { margin-top: 1em; }
 
 .privacy-card a,
-.testimony-card a,
 .contact-lines a,
 .church-intro a {
   color: var(--crimson);
@@ -750,7 +744,7 @@ fieldset[aria-invalid="true"] { border-color: var(--crimson); }
   .site-header.is-open .site-nav { display: flex; }
   .site-nav a { padding: 14px 8px; border-radius: 8px; font-size: 20px; }
   .hero { padding-top: 48px; }
-  .panel, .testimony-card, .privacy-card, .print-card { padding: 24px 18px 28px; }
+  .panel, .privacy-card, .print-card { padding: 24px 18px 28px; }
   .contact-form__grid, .print-grid { grid-template-columns: 1fr; }
   .footer__inner { justify-content: center; text-align: center; }
   .footer__icons { justify-content: center; width: 100%; }
