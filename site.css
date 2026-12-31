@@ -164,6 +164,7 @@ a { color: inherit; }
   font-size: 18px;
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .site-nav a:hover { background: rgba(246, 240, 225, 0.08); }
@@ -682,8 +683,7 @@ fieldset[aria-invalid="true"] { border-color: var(--crimson); }
   #examples .examples__scroller > .card { flex-basis: 100%; }
 }
 
-@media (max-width: 760px) {
-  .wrap { width: min(1080px, calc(100% - 32px)); }
+@media (max-width: 960px) {
   .nav-toggle { display: inline-flex; margin-left: auto; }
   .site-header .brand span { display: none; }
   .header-bar { gap: 10px; }
@@ -702,6 +702,10 @@ fieldset[aria-invalid="true"] { border-color: var(--crimson); }
   }
   .site-header.is-open .site-nav { display: flex; }
   .site-nav a { padding: 14px 8px; border-radius: 8px; font-size: 20px; }
+}
+
+@media (max-width: 760px) {
+  .wrap { width: min(1080px, calc(100% - 32px)); }
   .hero { padding-top: 48px; }
   .panel, .privacy-card, .print-card { padding: 24px 18px 28px; }
   .contact-form__grid, .print-grid { grid-template-columns: 1fr; }
