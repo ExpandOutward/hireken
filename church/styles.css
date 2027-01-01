@@ -34,6 +34,28 @@
   line-height: 1.25;
 }
 
+#church .church-intro__tip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 8px 0 2px;
+  padding: 6px 14px;
+  border: 1px solid #1c1917;
+  border-radius: 999px;
+  background: #e4c56a;
+  color: #1c1917;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+#church .church-intro__tip:hover {
+  background: #f0e2b4;
+}
+
 #church .print-card h2 {
   margin-bottom: 8px;
 }
@@ -164,12 +186,10 @@
 }
 
 .game-card__actions {
-  position: absolute;
-  bottom: 10px;
-  left: 10px;
   display: flex;
+  justify-content: center;
   gap: 8px;
-  max-width: calc(74% - 10px);
+  margin-top: 12px;
 }
 
 .game-card__actions button {
@@ -327,9 +347,8 @@
   }
 
   .game-card__actions {
-    bottom: 8px;
-    left: 8px;
     gap: 6px;
+    margin-top: 10px;
   }
 
   .game-card__actions button {
