@@ -101,6 +101,21 @@
                         </div>
                     </div>
                 </article>
+                <article class="game-card">
+                    <h2>Intervention</h2>
+                    <p class="game-card__soon">(Coming 2027)</p>
+                    <div class="game-card__cover">
+                        <!-- To swap cover art, replace church/intervention-cover.webp and update both img tags below.
+                             Keep the enlarge button around the card image, and leave Play and About outside that button. -->
+                        <button class="game-card__enlarge" type="button" data-game-dialog="game-intervention-cover" aria-label="Enlarge Intervention cover art">
+                            <img class="game-card__art" src="intervention-cover.webp" alt="Intervention cover art: a winged figure with glowing eyes and a halo holds a sword, while dark figures reach toward a kneeling man, with the title Intervention and the line Courtesy of Empowering David, LLC." width="1024" height="1024">
+                        </button>
+                        <div class="game-card__actions">
+                            <button class="game-card__play" type="button" disabled>Play</button>
+                            <button class="game-card__about" type="button" data-game-dialog="game-intervention-about">About</button>
+                        </div>
+                    </div>
+                </article>
             </div>
             <dialog class="game-dialog" id="game-untitled-about" aria-labelledby="game-untitled-about-title">
                 <div class="game-dialog__panel">
@@ -120,6 +135,23 @@
                 <div class="game-lightbox__frame">
                     <button class="game-dialog__close" type="button">Close</button>
                     <img src="empowering-daniel-cover.webp" alt="Empowering Daniel cover art: a man holding a Holy Bible stands in the rain before a glowing cross, with a bearded man beside a black limousine." width="1024" height="1024">
+                </div>
+            </dialog>
+            <dialog class="game-dialog" id="game-intervention-about" aria-labelledby="game-intervention-about-title">
+                <div class="game-dialog__panel">
+                    <button class="game-dialog__close" type="button">Close</button>
+                    <h2 id="game-intervention-about-title">Intervention</h2>
+                    <p>(Coming 2027)</p>
+                    <h3>Story</h3>
+                    <p>[Story text goes here]</p>
+                    <h3>Game Play</h3>
+                    <p>[Game Play text goes here]</p>
+                </div>
+            </dialog>
+            <dialog class="game-dialog game-lightbox" id="game-intervention-cover" aria-label="Intervention cover art">
+                <div class="game-lightbox__frame">
+                    <button class="game-dialog__close" type="button">Close</button>
+                    <img src="intervention-cover.webp" alt="Intervention cover art: a winged figure with glowing eyes and a halo holds a sword, while dark figures reach toward a kneeling man, with the title Intervention and the line Courtesy of Empowering David, LLC." width="1024" height="1024">
                 </div>
             </dialog>
             <h1 class="emboss">Promotional</h1>
